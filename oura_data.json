@@ -1,116 +1,56 @@
 {
-  "pulled": "2026-11-29 12:00",
+  "pulled": "2026-12-06 12:00",
   "athlete": "Matt Harris",
   "baselines": {
     "rhr": 57,
     "rhr_range": "56-59",
     "hrv": 43,
     "temp_flag_threshold": 0.5,
-    "avg_rhr_14d": 57.5,
-    "avg_hrv_14d": 33.1
+    "avg_rhr_14d": 57.6,
+    "avg_hrv_14d": 31.9
   },
   "latest": {
-    "date": "2026-11-27",
-    "readiness": 93,
-    "readiness_label": "Optimal",
+    "date": "2026-12-06",
+    "readiness": 81,
+    "readiness_label": "Good",
     "contributors": {
-      "activity_balance": 98,
-      "body_temperature": 82,
-      "hrv_balance": 85,
-      "previous_day_activity": 94,
-      "previous_night": 100,
-      "recovery_index": 100,
-      "resting_heart_rate": 96,
-      "sleep_balance": 85,
-      "sleep_regularity": 90
+      "activity_balance": 72,
+      "body_temperature": 98,
+      "hrv_balance": 74,
+      "previous_day_activity": 87,
+      "previous_night": 92,
+      "recovery_index": 48,
+      "resting_heart_rate": 98,
+      "sleep_balance": 80,
+      "sleep_regularity": 84
     },
     "sleep": {
-      "total": "8h04m",
-      "total_minutes": 484,
-      "deep_minutes": 64,
-      "rem_minutes": 137,
-      "light_minutes": 284,
-      "awake_minutes": 58
+      "total": "0h54m",
+      "total_minutes": 54,
+      "deep_minutes": 4,
+      "rem_minutes": 0,
+      "light_minutes": 50,
+      "awake_minutes": 42
     },
-    "rhr": 49,
-    "hrv": 41,
-    "temp_dev": 0.5,
-    "resp_rate": 13.25,
+    "rhr": 60,
+    "hrv": 29,
+    "temp_dev": -0.4,
+    "resp_rate": null,
     "stress": {
-      "stress_high_minutes": 150,
-      "recovery_high_minutes": 105,
-      "day_summary": "normal"
+      "stress_high_minutes": 0,
+      "recovery_high_minutes": 0,
+      "day_summary": "—"
     },
     "resilience": {
       "level": "strong",
       "contributors": {
-        "sleep_recovery": 71.1,
-        "daytime_recovery": 63.5,
-        "stress": 46.8
+        "sleep_recovery": 70.7,
+        "daytime_recovery": 61.2,
+        "stress": 53.0
       }
     }
   },
   "trend": [
-    {
-      "date": "2026-11-15",
-      "readiness": 85,
-      "rhr": 63,
-      "hrv": 34,
-      "temp_dev": 0.3,
-      "stress_min": 30,
-      "resilience": "solid",
-      "flag": true
-    },
-    {
-      "date": "2026-11-16",
-      "readiness": 86,
-      "rhr": 48,
-      "hrv": 37,
-      "temp_dev": 0.1,
-      "stress_min": 135,
-      "resilience": "solid",
-      "flag": true
-    },
-    {
-      "date": "2026-11-17",
-      "readiness": 91,
-      "rhr": 62,
-      "hrv": 22,
-      "temp_dev": -0.1,
-      "stress_min": 30,
-      "resilience": "solid",
-      "flag": true
-    },
-    {
-      "date": "2026-11-18",
-      "readiness": 81,
-      "rhr": 65,
-      "hrv": 28,
-      "temp_dev": -0.1,
-      "stress_min": 75,
-      "resilience": "solid",
-      "flag": true
-    },
-    {
-      "date": "2026-11-19",
-      "readiness": 92,
-      "rhr": 49,
-      "hrv": 41,
-      "temp_dev": 0.1,
-      "stress_min": 15,
-      "resilience": "solid",
-      "flag": false
-    },
-    {
-      "date": "2026-11-20",
-      "readiness": 85,
-      "rhr": 47,
-      "hrv": 41,
-      "temp_dev": 0.1,
-      "stress_min": 105,
-      "resilience": "solid",
-      "flag": false
-    },
     {
       "date": "2026-11-22",
       "readiness": 90,
@@ -160,159 +100,229 @@
       "stress_min": 150,
       "resilience": "strong",
       "flag": true
+    },
+    {
+      "date": "2026-11-29",
+      "readiness": 79,
+      "rhr": 51,
+      "hrv": 33,
+      "temp_dev": -0.4,
+      "stress_min": 90,
+      "resilience": "strong",
+      "flag": true
+    },
+    {
+      "date": "2026-11-30",
+      "readiness": 85,
+      "rhr": 53,
+      "hrv": 31,
+      "temp_dev": 0.2,
+      "stress_min": 15,
+      "resilience": "strong",
+      "flag": true
+    },
+    {
+      "date": "2026-12-01",
+      "readiness": 85,
+      "rhr": 50,
+      "hrv": 35,
+      "temp_dev": 0.1,
+      "stress_min": 225,
+      "resilience": "strong",
+      "flag": true
+    },
+    {
+      "date": "2026-12-02",
+      "readiness": 72,
+      "rhr": 52,
+      "hrv": 32,
+      "temp_dev": 0.7,
+      "stress_min": 30,
+      "resilience": "strong",
+      "flag": true
+    },
+    {
+      "date": "2026-12-03",
+      "readiness": 89,
+      "rhr": 64,
+      "hrv": 31,
+      "temp_dev": -0.5,
+      "stress_min": 120,
+      "resilience": "strong",
+      "flag": true
+    },
+    {
+      "date": "2026-12-04",
+      "readiness": 84,
+      "rhr": 63,
+      "hrv": 31,
+      "temp_dev": 0.4,
+      "stress_min": 30,
+      "resilience": "strong",
+      "flag": true
+    },
+    {
+      "date": "2026-12-06",
+      "readiness": 81,
+      "rhr": 60,
+      "hrv": 29,
+      "temp_dev": -0.4,
+      "stress_min": 0,
+      "resilience": "strong",
+      "flag": true
     }
   ],
   "strava": {
-    "acute_7d_mins": 75,
-    "chronic_28d_weekly_mins": 58,
-    "acwr": 1.29,
-    "sessions_7d": 3,
-    "fitness_ctl": 5.5,
-    "fatigue_atl": 7.6,
-    "form_tsb": -2.1,
+    "acute_7d_mins": 53,
+    "chronic_28d_weekly_mins": 62,
+    "acwr": 0.85,
+    "sessions_7d": 2,
+    "fitness_ctl": 5.7,
+    "fatigue_atl": 6.6,
+    "form_tsb": -1.0,
     "ff_series": [
       {
-        "date": "2026-11-02",
-        "fitness": 2.9,
-        "form": -2.4
-      },
-      {
-        "date": "2026-11-03",
-        "fitness": 3.7,
-        "form": -5.7
-      },
-      {
-        "date": "2026-11-04",
-        "fitness": 3.6,
-        "form": -4.6
-      },
-      {
-        "date": "2026-11-05",
-        "fitness": 3.5,
-        "form": -3.6
-      },
-      {
-        "date": "2026-11-06",
-        "fitness": 3.4,
-        "form": -2.7
-      },
-      {
-        "date": "2026-11-07",
-        "fitness": 3.4,
-        "form": -2.0
-      },
-      {
-        "date": "2026-11-08",
-        "fitness": 4.3,
-        "form": -6.0
-      },
-      {
         "date": "2026-11-09",
-        "fitness": 4.2,
-        "form": -4.8
+        "fitness": 3.9,
+        "form": -5.0
       },
       {
         "date": "2026-11-10",
-        "fitness": 4.1,
-        "form": -3.7
+        "fitness": 3.8,
+        "form": -3.9
       },
       {
         "date": "2026-11-11",
-        "fitness": 4.0,
-        "form": -2.7
+        "fitness": 3.7,
+        "form": -3.0
       },
       {
         "date": "2026-11-12",
-        "fitness": 3.9,
-        "form": -1.9
+        "fitness": 3.6,
+        "form": -2.2
       },
       {
         "date": "2026-11-13",
-        "fitness": 3.8,
-        "form": -1.3
-      },
-      {
-        "date": "2026-11-14",
-        "fitness": 4.8,
-        "form": -6.0
-      },
-      {
-        "date": "2026-11-15",
-        "fitness": 4.7,
-        "form": -4.6
-      },
-      {
-        "date": "2026-11-16",
-        "fitness": 4.6,
-        "form": -3.5
-      },
-      {
-        "date": "2026-11-17",
-        "fitness": 5.2,
-        "form": -5.8
-      },
-      {
-        "date": "2026-11-18",
-        "fitness": 5.1,
-        "form": -4.5
-      },
-      {
-        "date": "2026-11-19",
-        "fitness": 5.0,
-        "form": -3.3
-      },
-      {
-        "date": "2026-11-20",
-        "fitness": 4.9,
-        "form": -2.3
-      },
-      {
-        "date": "2026-11-21",
-        "fitness": 4.7,
+        "fitness": 3.6,
         "form": -1.5
       },
       {
+        "date": "2026-11-14",
+        "fitness": 4.6,
+        "form": -6.2
+      },
+      {
+        "date": "2026-11-15",
+        "fitness": 4.5,
+        "form": -4.9
+      },
+      {
+        "date": "2026-11-16",
+        "fitness": 4.4,
+        "form": -3.7
+      },
+      {
+        "date": "2026-11-17",
+        "fitness": 5.0,
+        "form": -6.0
+      },
+      {
+        "date": "2026-11-18",
+        "fitness": 4.9,
+        "form": -4.7
+      },
+      {
+        "date": "2026-11-19",
+        "fitness": 4.8,
+        "form": -3.5
+      },
+      {
+        "date": "2026-11-20",
+        "fitness": 4.7,
+        "form": -2.5
+      },
+      {
+        "date": "2026-11-21",
+        "fitness": 4.5,
+        "form": -1.7
+      },
+      {
         "date": "2026-11-22",
-        "fitness": 5.4,
-        "form": -4.2
+        "fitness": 5.2,
+        "form": -4.4
       },
       {
         "date": "2026-11-23",
-        "fitness": 5.2,
-        "form": -3.0
+        "fitness": 5.0,
+        "form": -3.2
       },
       {
         "date": "2026-11-24",
-        "fitness": 5.6,
-        "form": -4.2
+        "fitness": 5.4,
+        "form": -4.3
       },
       {
         "date": "2026-11-25",
-        "fitness": 5.4,
-        "form": -3.0
+        "fitness": 5.3,
+        "form": -3.2
       },
       {
         "date": "2026-11-26",
-        "fitness": 5.3,
-        "form": -2.0
+        "fitness": 5.1,
+        "form": -2.2
       },
       {
         "date": "2026-11-27",
-        "fitness": 5.2,
-        "form": -1.2
+        "fitness": 5.0,
+        "form": -1.3
       },
       {
         "date": "2026-11-28",
-        "fitness": 5.6,
-        "form": -3.1
+        "fitness": 5.5,
+        "form": -3.3
       },
       {
         "date": "2026-11-29",
-        "fitness": 5.5,
-        "form": -2.1
+        "fitness": 5.3,
+        "form": -2.3
+      },
+      {
+        "date": "2026-11-30",
+        "fitness": 5.2,
+        "form": -1.4
+      },
+      {
+        "date": "2026-12-01",
+        "fitness": 5.9,
+        "form": -4.6
+      },
+      {
+        "date": "2026-12-02",
+        "fitness": 5.8,
+        "form": -3.3
+      },
+      {
+        "date": "2026-12-03",
+        "fitness": 6.1,
+        "form": -4.1
+      },
+      {
+        "date": "2026-12-04",
+        "fitness": 5.9,
+        "form": -2.9
+      },
+      {
+        "date": "2026-12-05",
+        "fitness": 5.8,
+        "form": -1.9
+      },
+      {
+        "date": "2026-12-06",
+        "fitness": 5.7,
+        "form": -1.0
       }
     ],
-    "pulled": "2026-11-29 12:00",
+    "pulled": "2026-12-06 12:00",
     "note": "Duration-based load (moving time). Treadmill lever sessions: pace/power/TSS invalid (85% BW). Outdoor rides: power estimated, unreliable. HR not aggregated across mixed session types as it would mislead. ACWR sweet spot ~0.8-1.3 (Gabbett 2016) — discussion aid, not a verdict."
   }
 }
